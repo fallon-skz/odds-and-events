@@ -1,0 +1,9 @@
+#bank,
+#oddNumberBank,
+#evenNumberBank {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  border: 2px solid black;
+  padding: 15px;
+}
